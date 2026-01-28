@@ -38,7 +38,7 @@ function DateInput<T extends FieldValues>({ form, fieldName }: DateInputProps<T>
                 <Button
                   variant={'outline'}
                   className={cn(
-                    'w-[330px] pl-3 text-left bg-first font-normal',
+                    'w-[330px] pl-3 text-left bg-first  text-white font-normal',
                     !field.value && 'text-muted-foreground'
                   )}
                 >
