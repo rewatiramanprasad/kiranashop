@@ -33,7 +33,7 @@ async function DashboardPage() {
     { heading: 'Maximum dues', data: response!.maxDues },
     { heading: 'Minimum dues', data: response!.minDues },
   ]
-
+console.log('Data to be rendered:', data)
   if (errorMessage) {
     return (
       <Container>
@@ -56,13 +56,13 @@ async function DashboardPage() {
           data.map((item) => {
             const id = typeof item.data !== 'string' ? item.data.id! : ''
             const link = typeof item.data !== 'string' ? `/list/${id}` : '#'
+            const value = typeof item.data === 'string' ? item.data : item.data.name
             return (
               <Link key={item.heading} href={link}>
                 <div className="flex  flex-col gap-6 justify-center items-center h-38 m-8 bg-third text-first  rounded-lg shadow-md">
                   <h2 className="text-xl font-bold">{item.heading}</h2>
-                  {typeof item.data !== 'string' && (
-                    <p className="text-lg">{item.data.name}</p>
-                  )}
+                    <p className="text-lg">{value}</p>
+                 
                 </div>
               </Link>
             )
