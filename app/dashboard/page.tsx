@@ -33,7 +33,6 @@ async function DashboardPage() {
     { heading: 'Maximum dues', data: response!.maxDues },
     { heading: 'Minimum dues', data: response!.minDues },
   ]
-console.log('Data to be rendered:', data)
   if (errorMessage) {
     return (
       <Container>
