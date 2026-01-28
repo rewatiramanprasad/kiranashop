@@ -36,6 +36,7 @@ function FormInput<T extends FieldValues>({
               type={formType}
               placeholder={placeHolder}
               disabled={disabled}
+              className="text-white  disabled:bg-gray-900 "
               {...field}
             />
           </FormControl>
